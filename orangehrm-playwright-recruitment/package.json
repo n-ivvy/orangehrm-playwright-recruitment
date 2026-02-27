@@ -1,0 +1,13 @@
+{
+  "name": "orangehrm-playwright-recruitment",
+  "version": "1.0.0",
+  "description": "Playwright Automation - OrangeHRM Recruitment Module",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.42.0"
+  }
+}
